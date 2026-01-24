@@ -93,7 +93,7 @@ namespace MotoFixLUZ
                     TrabajoRealizado = txtServicio.Text?.Trim() ?? "",
                     Observacion = txtObervacion.Text?.Trim() ?? "",
                     Estado = true,
-                    PrecioEstimado = Convert.ToDecimal(txtPrecioEstimado.Text.Trim() ?? "0")
+                    PrecioEstimado = txtPrecioEstimado.Text.Trim() ?? ""
                 });
             }
             else
@@ -104,7 +104,7 @@ namespace MotoFixLUZ
                 servicio.Estado = true;
                 servicio.TrabajoRealizado = txtServicio.Text?.Trim() ?? "";
                 servicio.Observacion = txtObervacion.Text?.Trim() ?? "";
-                servicio.PrecioEstimado = Convert.ToDecimal(txtPrecioEstimado.Text.Trim() ?? "0");
+                servicio.PrecioEstimado =  txtPrecioEstimado.Text.Trim() ?? "";
             }
             app.SaveChanges();
 

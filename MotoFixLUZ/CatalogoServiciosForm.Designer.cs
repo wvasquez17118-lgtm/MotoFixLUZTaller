@@ -148,7 +148,6 @@
             txtPrecioEstimado.Name = "txtPrecioEstimado";
             txtPrecioEstimado.Size = new Size(322, 51);
             txtPrecioEstimado.TabIndex = 15;
-            txtPrecioEstimado.KeyPress += txtPrecioEstimado_KeyPress;
             // 
             // txtObervacion
             // 

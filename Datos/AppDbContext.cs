@@ -13,7 +13,7 @@ namespace Datos
         public DbSet<IngresoTaller> IngresoTaller => Set<IngresoTaller>();
         public DbSet<IngresoTallerDetalles> IngresoTallerDetalles => Set<IngresoTallerDetalles>();
         protected override void OnConfiguring(DbContextOptionsBuilder options)
-            => options.UseSqlServer(@"Server=.;Database=MotoFixLuz;Trusted_Connection=True;TrustServerCertificate=True");
+            => options.UseSqlServer(@"Server=DESKTOP-5RLE689;Database=MotoFixLuz;Trusted_Connection=True;TrustServerCertificate=True");
         //@"Server=.\SQLEXPRESS;Database=MotoFixLuz;Trusted_Connection=True;TrustServerCertificate=True"
     }
 }
