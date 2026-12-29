@@ -33,6 +33,9 @@
             menuPrincipalStrip = new MenuStrip();
             motosToolStripMenuItem = new ToolStripMenuItem();
             flowMenu = new FlowLayoutPanel();
+            btnRegistroMotos = new Button();
+            btnRegistrarAtencion = new Button();
+            btnVerHistorial = new Button();
             panelRibbon = new Panel();
             panelInferior = new Panel();
             lblFooter = new Label();
@@ -64,6 +67,9 @@
             // flowMenu
             // 
             flowMenu.BackColor = Color.Transparent;
+            flowMenu.Controls.Add(btnRegistroMotos);
+            flowMenu.Controls.Add(btnRegistrarAtencion);
+            flowMenu.Controls.Add(btnVerHistorial);
             flowMenu.Dock = DockStyle.Fill;
             flowMenu.Location = new Point(0, 0);
             flowMenu.Name = "flowMenu";
@@ -71,6 +77,66 @@
             flowMenu.Size = new Size(1328, 100);
             flowMenu.TabIndex = 1;
             flowMenu.WrapContents = false;
+            // 
+            // btnRegistroMotos
+            // 
+            btnRegistroMotos.BackColor = Color.White;
+            btnRegistroMotos.FlatAppearance.BorderColor = Color.FromArgb(200, 210, 225);
+            btnRegistroMotos.FlatAppearance.MouseDownBackColor = Color.FromArgb(210, 225, 240);
+            btnRegistroMotos.FlatAppearance.MouseOverBackColor = Color.FromArgb(227, 242, 253);
+            btnRegistroMotos.FlatStyle = FlatStyle.Flat;
+            btnRegistroMotos.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnRegistroMotos.Image = MotoFixLUZ.Properties.Resources.icon_motos;
+            btnRegistroMotos.ImageAlign = ContentAlignment.MiddleCenter;
+            btnRegistroMotos.Margin = new Padding(4);
+            btnRegistroMotos.Name = "btnRegistroMotos";
+            btnRegistroMotos.Padding = new Padding(4);
+            btnRegistroMotos.Size = new Size(180, 80);
+            btnRegistroMotos.TabIndex = 0;
+            btnRegistroMotos.Text = "Registro de Motos";
+            btnRegistroMotos.TextAlign = ContentAlignment.MiddleCenter;
+            btnRegistroMotos.TextImageRelation = TextImageRelation.ImageAboveText;
+            btnRegistroMotos.UseVisualStyleBackColor = false;
+            // 
+            // btnRegistrarAtencion
+            // 
+            btnRegistrarAtencion.BackColor = Color.White;
+            btnRegistrarAtencion.FlatAppearance.BorderColor = Color.FromArgb(200, 210, 225);
+            btnRegistrarAtencion.FlatAppearance.MouseDownBackColor = Color.FromArgb(210, 225, 240);
+            btnRegistrarAtencion.FlatAppearance.MouseOverBackColor = Color.FromArgb(227, 242, 253);
+            btnRegistrarAtencion.FlatStyle = FlatStyle.Flat;
+            btnRegistrarAtencion.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnRegistrarAtencion.Image = MotoFixLUZ.Properties.Resources.icon_herramientas;
+            btnRegistrarAtencion.ImageAlign = ContentAlignment.MiddleCenter;
+            btnRegistrarAtencion.Margin = new Padding(4);
+            btnRegistrarAtencion.Name = "btnRegistrarAtencion";
+            btnRegistrarAtencion.Padding = new Padding(4);
+            btnRegistrarAtencion.Size = new Size(180, 80);
+            btnRegistrarAtencion.TabIndex = 1;
+            btnRegistrarAtencion.Text = "Registrar atención";
+            btnRegistrarAtencion.TextAlign = ContentAlignment.MiddleCenter;
+            btnRegistrarAtencion.TextImageRelation = TextImageRelation.ImageAboveText;
+            btnRegistrarAtencion.UseVisualStyleBackColor = false;
+            // 
+            // btnVerHistorial
+            // 
+            btnVerHistorial.BackColor = Color.White;
+            btnVerHistorial.FlatAppearance.BorderColor = Color.FromArgb(200, 210, 225);
+            btnVerHistorial.FlatAppearance.MouseDownBackColor = Color.FromArgb(210, 225, 240);
+            btnVerHistorial.FlatAppearance.MouseOverBackColor = Color.FromArgb(227, 242, 253);
+            btnVerHistorial.FlatStyle = FlatStyle.Flat;
+            btnVerHistorial.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnVerHistorial.Image = MotoFixLUZ.Properties.Resources.icon_historialservicio;
+            btnVerHistorial.ImageAlign = ContentAlignment.MiddleCenter;
+            btnVerHistorial.Margin = new Padding(4);
+            btnVerHistorial.Name = "btnVerHistorial";
+            btnVerHistorial.Padding = new Padding(4);
+            btnVerHistorial.Size = new Size(180, 80);
+            btnVerHistorial.TabIndex = 2;
+            btnVerHistorial.Text = "Ver historial";
+            btnVerHistorial.TextAlign = ContentAlignment.MiddleCenter;
+            btnVerHistorial.TextImageRelation = TextImageRelation.ImageAboveText;
+            btnVerHistorial.UseVisualStyleBackColor = false;
             // 
             // panelRibbon
             // 
@@ -138,6 +204,9 @@
         private MenuStrip menuPrincipalStrip;
         private ToolStripMenuItem motosToolStripMenuItem;
         private FlowLayoutPanel flowMenu;
+        private Button btnRegistroMotos;
+        private Button btnRegistrarAtencion;
+        private Button btnVerHistorial;
         private Panel panelRibbon;
         private Panel panelInferior;
         private Label lblFooter;

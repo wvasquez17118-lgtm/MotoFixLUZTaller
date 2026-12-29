@@ -63,6 +63,16 @@ namespace MotoFixLUZ.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap fondopantalla {
+            get {
+                object obj = ResourceManager.GetObject("fondopantalla", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icon_cancel {
             get {
                 object obj = ResourceManager.GetObject("icon_cancel", resourceCulture);
